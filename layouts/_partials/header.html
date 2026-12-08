@@ -1,0 +1,35 @@
+<div class="navbar" role="navigation">
+    <nav class="menu" aria-label="Main Navigation">
+        <a href="{{ .Site.Home.Permalink }}" class="logo">
+            <span>{{ .Site.Params.handle | default "~/root" }}</span><span class="cursor" aria-hidden="true"></span>
+        </a>
+        <input type="checkbox" id="menu-trigger" class="menu-trigger" aria-label="Toggle navigation menu" />
+        <label for="menu-trigger">
+            <span class="menu-icon">
+                {{ partial "svgs/menu.svg" (dict "height" 22 "width" 22) . }}
+            </span>
+        </label>
+
+        <div class="trigger">
+            <ul class="trigger-container">
+                {{ $currentPage := . }}
+                {{ range .Site.Menus.main }}
+                <li>
+                    <a class="menu-link {{ if or ($currentPage.IsMenuCurrent "main" .) ($currentPage.HasMenuCurrent "main" .) }}active{{ end }}" href="{{ .URL }}">
+                        {{ .Name }}
+                    </a>
+                </li>
+                {{ end }}
+                <li class="menu-separator" aria-hidden="true">
+                    <span>/</span>
+                </li>
+            </ul>
+            <a id="mode" href="#" aria-label="Toggle black and white contrast mode" title="Toggle contrast mode">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor" stroke="none"></path>
+                </svg>
+            </a>
+        </div>
+    </nav>
+</div>

@@ -1,0 +1,169 @@
+/* Monochrome Black & White Chroma Syntax Highlighting */
+
+.bg {
+  color: #e5e5e5;
+  background-color: #0a0a0a;
+}
+
+.chroma {
+  color: #e5e5e5;
+  background-color: #0a0a0a;
+}
+
+.chroma .err {
+  color: #ffffff;
+  text-decoration: underline wavy #888888;
+}
+
+.chroma .lnlinks {
+  outline: none;
+  text-decoration: none;
+  color: inherit;
+}
+
+.chroma .lntd {
+  vertical-align: top;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+
+.chroma .lntable {
+  border-spacing: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+
+.chroma .hl {
+  background-color: #1f1f1f;
+}
+
+.chroma .lnt,
+.chroma .ln {
+  white-space: pre;
+  user-select: none;
+  margin-right: 0.4em;
+  padding: 0 0.4em;
+  color: #555555;
+}
+
+.chroma .line {
+  display: flex;
+}
+
+/* Keywords */
+.chroma .k,
+.chroma .kc,
+.chroma .kd,
+.chroma .kn,
+.chroma .kp,
+.chroma .kr,
+.chroma .kt,
+.chroma .nt {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.chroma .kc {
+  font-style: italic;
+}
+
+/* Identifiers & Functions */
+.chroma .n,
+.chroma .nx,
+.chroma .nv,
+.chroma .na,
+.chroma .nb,
+.chroma .bp,
+.chroma .nc,
+.chroma .no,
+.chroma .nd,
+.chroma .ni,
+.chroma .ne,
+.chroma .nf,
+.chroma .fm,
+.chroma .nl,
+.chroma .nn,
+.chroma .py,
+.chroma .vc,
+.chroma .vg,
+.chroma .vi,
+.chroma .vm {
+  color: #e5e5e5;
+}
+
+.chroma .nf,
+.chroma .nc {
+  color: #ffffff;
+}
+
+/* Strings & Literals */
+.chroma .s,
+.chroma .sa,
+.chroma .sb,
+.chroma .sc,
+.chroma .dl,
+.chroma .sd,
+.chroma .s2,
+.chroma .se,
+.chroma .sh,
+.chroma .si,
+.chroma .sx,
+.chroma .sr,
+.chroma .s1,
+.chroma .ss,
+.chroma .m,
+.chroma .mb,
+.chroma .mf,
+.chroma .mh,
+.chroma .mi,
+.chroma .il,
+.chroma .mo {
+  color: #bdbdbd;
+}
+
+/* Operators & Punctuation */
+.chroma .o,
+.chroma .ow,
+.chroma .p {
+  color: #969696;
+}
+
+.chroma .ow {
+  font-weight: 600;
+}
+
+/* Comments */
+.chroma .c,
+.chroma .ch,
+.chroma .cm,
+.chroma .c1,
+.chroma .cs,
+.chroma .cp,
+.chroma .cpf {
+  color: #6b6b6b;
+  font-style: italic;
+}
+
+/* Diffs & Generic */
+.chroma .gd {
+  color: #9a9a9a;
+  text-decoration: line-through;
+}
+
+.chroma .gi {
+  color: #ffffff;
+}
+
+.chroma .ge {
+  font-style: italic;
+}
+
+.chroma .gs,
+.chroma .gh,
+.chroma .gu,
+.chroma .gp {
+  color: #ffffff;
+  font-weight: 600;
+}

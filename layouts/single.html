@@ -1,0 +1,64 @@
+{{ define "main" }}
+<div class="wrapper post">
+    <main class="page-content" aria-label="Content">
+        <article>
+            <header class="header">
+                <h1 class="header-title">{{ .Title }}</h1>
+                {{ $configDateFormat := .Site.Params.dateFormat | default "2006-01-02" }}
+                {{ if or (not .Date.IsZero) (eq .Section "posts") }}
+                <div class="post-meta">
+                    {{ with .Date }}
+                    {{ $ISO_time := dateFormat "2006-01-02T15:04:05-07:00" . }}
+                    <time datetime="{{ $ISO_time }}" itemprop="datePublished">{{ .Format $configDateFormat }}</time>
+                    {{ end }}
+                    {{ if eq .Section "posts" }}
+                    <span>{{ .ReadingTime }} min read</span>
+                    <span>{{ .WordCount }} words</span>
+                    {{ end }}
+                </div>
+                {{ end }}
+                {{ with .Params.tags }}
+                <div class="post-tags">
+                    {{ range . }}
+                    <a class="post-tag" href="{{ (printf "tags/%s/" (. | urlize)) | relLangURL }}">#{{ . }}</a>
+                    {{ end }}
+                </div>
+                {{ end }}
+            </header>
+
+            {{ $hasTOC := ne .TableOfContents "<nav id=\"TableOfContents\"></nav>" }}
+            {{ if $hasTOC }}
+            {{ partial "toc.html" . }}
+            {{ end }}
+
+            <div class="page-content">
+                {{ .Content }}
+            </div>
+        </article>
+
+        {{ if eq .Section "posts" }}
+        {{ if or .PrevInSection .NextInSection }}
+        <nav class="post-nav" aria-label="Post navigation">
+            {{ with .PrevInSection }}
+            <a class="post-nav-item" href="{{ .RelPermalink }}">
+                <div class="nav-arrow">&larr; Previous</div>
+                <div class="post-title">{{ .Title }}</div>
+            </a>
+            {{ else }}
+            <span class="post-nav-item"></span>
+            {{ end }}
+
+            {{ with .NextInSection }}
+            <a class="post-nav-item" href="{{ .RelPermalink }}">
+                <div class="nav-arrow">Next &rarr;</div>
+                <div class="post-title">{{ .Title }}</div>
+            </a>
+            {{ end }}
+        </nav>
+        {{ end }}
+        {{ end }}
+
+        {{- partial "comments.html" . -}}
+    </main>
+</div>
+{{ end }}

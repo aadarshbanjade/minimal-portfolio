@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+{{- $defaultColor := .Site.Params.defaultColor | default "dark" -}}
+{{- if eq $defaultColor "dark" -}}
+<html lang="{{ .Site.Language.Locale | default "en-us" }}" class="dark">
+{{- else if eq $defaultColor "light" -}}
+<html lang="{{ .Site.Language.Locale | default "en-us" }}" class="light">
+{{- else -}}
+<html lang="{{ .Site.Language.Locale | default "en-us" }}">
+{{- end -}}
+    {{- partial "head.html" . -}}
+    <body data-theme="{{ $defaultColor }}" class="notransition">
+        {{- partial "scriptsBodyStart.html" . -}}
+        {{- partial "header.html" . -}}
+        {{- block "main" . }}{{- end }}
+        {{- partial "footer.html" . -}}
+        {{- partial "scriptsBodyEnd.html" . -}}
+    </body>
+</html>

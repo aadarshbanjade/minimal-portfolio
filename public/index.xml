@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Home on Aadarsh — DevOps &amp; Cloud · Linux · Containers</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content in Home on Aadarsh — DevOps &amp; Cloud · Linux · Containers</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 05 Dec 2026 21:05:00 +0545</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Why care about docker?</title>
+      <link>http://localhost:1313/posts/why-care-about-docker/</link>
+      <pubDate>Sat, 05 Dec 2026 21:05:00 +0545</pubDate>
+      
+      <guid>http://localhost:1313/posts/why-care-about-docker/</guid>
+      
+      <description>&lt;p&gt;Before I try to understand any technology, I always start with why should I care? What happens if I don&amp;rsquo;t care about it? What do I lose? I am stubborn to learn anything if I don&amp;rsquo;t get a proper reason why I am learning it. &amp;ldquo;Because companies ask for it&amp;rdquo; is a boring answer. It&amp;rsquo;s the same answer I used to get in school: &amp;ldquo;Because it&amp;rsquo;s asked in an examination&amp;rdquo;. If the response is such, then the whole point of learning is not coming from curiosity, it&amp;rsquo;s coming from what is already established, and in demand. I think learning what is in demand is good, but for me, it does not satisfy my curiosity. &amp;ldquo;Because most companies use it?&amp;rdquo; That&amp;rsquo;s fine reasoning, so now the next question is: why do all companies use it? What happens if today we remove all containers from this world? If I am doing a tech startup, and my engineers or I don&amp;rsquo;t know about containers, what would I miss? Software can still run, no? So why do I care?&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title>About</title>
+      <link>http://localhost:1313/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/about/</guid>
+      
+      <description>&lt;p&gt;Infrastructure engineer focused on Linux systems, container runtimes, cloud provisioning, and automation.&lt;/p&gt;
+&lt;h2 id=&#34;focus-areas&#34;&gt;Focus Areas&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Compute &amp;amp; Containers&lt;/strong&gt; — Linux internals, Docker, process isolation, reproducible images.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Infrastructure as Code&lt;/strong&gt; — Declarative provisioning and repeatable environments.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Networking &amp;amp; Reliability&lt;/strong&gt; — Edge routing, TLS, DNS, observability, and incident debugging.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;this-site&#34;&gt;This Site&lt;/h2&gt;
+&lt;p&gt;This site is a black-and-white notebook for documenting how infrastructure tools work from first principles—starting with &lt;em&gt;why&lt;/em&gt; a problem exists before jumping into configuration.&lt;/p&gt;</description>
+      
+    </item>
+    
+  </channel>
+</rss>

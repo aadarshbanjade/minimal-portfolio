@@ -1,0 +1,89 @@
+baseURL = 'https://example.org/'
+locale = 'en-us'
+title = 'Aadarsh — DevOps & Cloud · Linux · Containers'
+theme = 'hugo-blog-awesome'
+enableEmoji = false
+ignoreErrors = ['additional-script-loading-error']
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 4
+    ordered = false
+
+[menu]
+  [[menu.main]]
+    pageRef = '/'
+    name = 'Home'
+    url = '/'
+    weight = 10
+  [[menu.main]]
+    pageRef = 'posts'
+    name = 'Posts'
+    url = '/posts/'
+    weight = 20
+  [[menu.main]]
+    pageRef = 'about'
+    name = 'About'
+    url = '/about/'
+    weight = 30
+
+[params]
+  sitename = 'aadarsh'
+  handle = '~/aadarsh'
+  defaultColor = 'dark'
+  description = 'Third-year CS student in Nepal. Building a strong DevOps base, working towards ML infrastructure.'
+  mainSections = ['posts']
+  toc = true
+  tocOpen = false
+  goToTop = true
+  dateFormat = '2006-01-02'
+  rssFeedDescription = 'summary'
+
+[params.author]
+  name = 'Aadarsh'
+  intro = 'Aadarsh'
+  focus = 'DevOps & Cloud · Linux · Containers'
+  eyebrow = '$ whoami'
+  description = 'Third-year CS student in Nepal. Building a strong DevOps base, working towards ML infrastructure. I write down how things work under the hood.'
+
+[params.links]
+  github = 'https://github.com/aadarshbanjade'
+  email = 'aadarshbanjade.computer@gmail.com'
+  resume = '/resume.pdf'
+
+[[params.projects]]
+  name = 'Homelab (in progress)'
+  summary = 'linkding on Docker, in a Debian 13 VM on Proxmox.'
+
+[params.webmanifest]
+  name = 'Aadarsh'
+  short_name = 'aadarsh'
+  start_url = '/'
+  theme_color = '#000000'
+  background_color = '#000000'
+  display = 'standalone'
+
+[params.browserconfig]
+  TileColor = '#000000'
+
+[[params.socialIcons]]
+  name = 'github'
+  url = 'https://github.com/aadarshbanjade'
+
+[[params.socialIcons]]
+  name = 'email'
+  url = 'mailto:aadarshbanjade.computer@gmail.com'
+
+[[params.socialIcons]]
+  name = 'cv'
+  title = 'Resume'
+  url = '/resume.pdf'
+
+[[params.socialIcons]]
+  name = 'Rss'
+  url = '/index.xml'

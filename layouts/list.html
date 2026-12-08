@@ -1,0 +1,25 @@
+{{- define "main" -}}
+<div class="wrapper list-page">
+    <header class="header">
+        <h1 class="header-title">{{ .Title }}</h1>
+        <p class="list-subtitle">{{ len .Pages }} {{ if eq (len .Pages) 1 }}entry{{ else }}entries{{ end }} logged</p>
+    </header>
+    <main class="page-content" aria-label="Content">
+        {{ if gt (len .Pages) 0 }}
+            {{ range .Pages.GroupByDate "2006" }}
+            {{ $year := .Key }}
+            <h2 class="post-year">{{ $year }}</h2>
+            <div class="post-list">
+                {{ range .Pages }}
+                {{ partial "postCard" . }}
+                {{ end }}
+            </div>
+            {{ end }}
+        {{ else }}
+            <div class="empty-state">
+                No published entries yet.
+            </div>
+        {{ end }}
+    </main>
+</div>
+{{- end -}}

@@ -1,0 +1,158 @@
+// Monochrome Code Styling
+code {
+  font-family: $mono-family;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: "calt" 1;
+  font-variant-ligatures: normal;
+  white-space: pre;
+  word-spacing: normal;
+  word-break: normal;
+  word-wrap: normal;
+  font-size: inherit;
+}
+
+li > code,
+p > code {
+  white-space: pre-wrap;
+  font-size: 0.88em;
+  padding: 1px 4px;
+  position: relative;
+  top: -1px;
+  color: $inline-code-text;
+  background-color: $inline-code-bg;
+  border-radius: 2px;
+  border: 1px solid $light;
+}
+
+pre {
+  background-color: #0a0a0a;
+  border: 1px solid #222222;
+  border-radius: 2px;
+  padding: 0.9rem 1.1rem;
+  display: block;
+  overflow-x: auto;
+
+  @include media-query($on-mobile) {
+    margin: 0 calc(51% - 51vw);
+  }
+
+  &::-webkit-scrollbar {
+    height: 0.45rem;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: #141414;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: #3a3a3a;
+    border-radius: 2px;
+  }
+
+  &::-webkit-scrollbar-thumb:hover {
+    background: #555555;
+  }
+
+  > code {
+    color: #e5e5e5;
+    max-width: 50rem;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.55;
+    display: block;
+    border: 0;
+  }
+}
+
+.highlight table td {
+  padding: 5px;
+}
+
+.highlight table pre {
+  margin: 0;
+}
+
+.highlight,
+.highlight .w {
+  color: #e5e5e5;
+}
+
+.highlight .err {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.highlight .c,
+.highlight .cd,
+.highlight .cm,
+.highlight .c1,
+.highlight .cs {
+  color: #6b6b6b;
+  font-style: italic;
+}
+
+.highlight .cp,
+.highlight .nt,
+.highlight .k,
+.highlight .kn,
+.highlight .kp,
+.highlight .kr,
+.highlight .kv,
+.highlight .kt,
+.highlight .kd,
+.highlight .gh {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.highlight .kc {
+  color: #ffffff;
+  font-style: italic;
+}
+
+.highlight .o,
+.highlight .ow,
+.highlight .p,
+.highlight .pi {
+  color: #969696;
+}
+
+.highlight .gi {
+  color: #ffffff;
+  background-color: #161616;
+}
+
+.highlight .gd {
+  color: #9a9a9a;
+  background-color: #161616;
+}
+
+.highlight .s,
+.highlight .sb,
+.highlight .sc,
+.highlight .sd,
+.highlight .s2,
+.highlight .sh,
+.highlight .sx,
+.highlight .s1,
+.highlight .si,
+.highlight .sr,
+.highlight .se,
+.highlight .m,
+.highlight .mf,
+.highlight .mh,
+.highlight .mi,
+.highlight .il,
+.highlight .mo,
+.highlight .mb,
+.highlight .mx {
+  color: #bdbdbd;
+}
+
+.highlight .nn,
+.highlight .nc,
+.highlight .no,
+.highlight .na,
+.highlight .ss {
+  color: #e5e5e5;
+}

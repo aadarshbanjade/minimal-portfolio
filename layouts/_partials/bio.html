@@ -1,0 +1,58 @@
+{{ $avatar_img := .Site.Params.author.avatar }}
+{{ $avatar_img_alt := .Site.Params.author.name | default "Author" }}
+{{ $image := "" }}
+{{ if $avatar_img }}
+  {{ $image = resources.Get $avatar_img }}
+{{ end }}
+
+<section class="author" aria-label="Introduction">
+    {{ with .Site.Params.author.eyebrow }}
+    <div class="author-eyebrow">{{ . }}</div>
+    {{ end }}
+
+    <div class="author-header">
+        {{ with $image }}
+        {{ if eq .MediaType.SubType "svg" }}
+        <img class="author-avatar" src="{{ .RelPermalink }}" alt="{{ $avatar_img_alt }}" width="60" height="60" />
+        {{ else }}
+        {{ $image1x := $image.Fill "60x60 center webp" }}
+        {{ $image2x := $image.Fill "120x120 center webp" }}
+        <img
+            class="author-avatar"
+            src="{{ $image1x.RelPermalink }}"
+            srcset="{{ $image2x.RelPermalink }} 2x"
+            alt="{{ $avatar_img_alt }}"
+            width="{{ $image1x.Width }}"
+            height="{{ $image1x.Height }}" />
+        {{ end }}
+        {{ end }}
+
+        <div>
+            <h1 class="author-name">{{ .Site.Params.author.intro | default .Site.Title }}</h1>
+            {{ if or .Site.Params.author.role .Site.Params.author.focus }}
+            <p class="author-role">
+                {{ with .Site.Params.author.role }}{{ . }}{{ end }}
+                {{ if and .Site.Params.author.role .Site.Params.author.focus }} — {{ end }}
+                {{ with .Site.Params.author.focus }}{{ . }}{{ end }}
+            </p>
+            {{ end }}
+        </div>
+    </div>
+
+    {{ with .Site.Params.author.description }}
+    <p class="author-bio">{{ . }}</p>
+    {{ end }}
+
+    <div class="author-actions">
+        <a class="action-link" href="{{ "posts/" | relLangURL }}">Read writing &rarr;</a>
+        {{ with .Site.Params.links.github }}
+        <a class="action-link action-link--secondary" href="{{ . }}" target="_blank" rel="noopener noreferrer me">GitHub &#8599;</a>
+        {{ end }}
+        {{ with .Site.Params.links.email }}
+        <a class="action-link action-link--secondary" href="mailto:{{ . }}">Email</a>
+        {{ end }}
+        {{ with .Site.Params.links.resume }}
+        <a class="action-link action-link--secondary" href="{{ . }}" target="_blank" rel="noopener noreferrer">Resume &#8599;</a>
+        {{ end }}
+    </div>
+</section>

@@ -1,0 +1,49 @@
+{{ define "main" }}
+<div class="wrapper">
+    {{ partial "bio" . }}
+
+    {{ with .Site.Params.projects }}
+    <section class="infra-section" aria-label="Projects">
+        <div class="section-head">
+            <h2 class="section-label">Projects</h2>
+        </div>
+        <ul class="ledger-list">
+            {{ range . }}
+            <li class="ledger-row{{ if not .meta }} ledger-row--two{{ end }}">
+                <span class="ledger-key">
+                    {{ if .url }}
+                    <a class="ledger-link" href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .name }} &#8599;</a>
+                    {{ else }}
+                    {{ .name }}
+                    {{ end }}
+                </span>
+                <span class="ledger-val">{{ .summary }}</span>
+                {{ with .meta }}<span class="ledger-meta">{{ . }}</span>{{ end }}
+            </li>
+            {{ end }}
+        </ul>
+    </section>
+    {{ end }}
+
+    <main class="infra-section" aria-label="Recent Writing">
+        <div class="section-head">
+            <h2 class="posts-item-note">{{ T "home.recent_posts" }}</h2>
+            <a class="section-more" href="{{ "posts/" | relLangURL }}">All posts &rarr;</a>
+        </div>
+
+        {{ $pagesToShow := where .Site.RegularPages "Type" "in" site.Params.mainSections }}
+        {{ $posts := $pagesToShow.ByDate.Reverse }}
+        {{ if gt (len $posts) 0 }}
+        <div class="post-list">
+            {{ range first 5 $posts }}
+            {{ partial "postCard" . }}
+            {{ end }}
+        </div>
+        {{ else }}
+        <div class="empty-state">
+            No published posts yet. Add or publish markdown files under <code>content/posts/</code>.
+        </div>
+        {{ end }}
+    </main>
+</div>
+{{ end }}

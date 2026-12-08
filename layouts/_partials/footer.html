@@ -1,0 +1,15 @@
+<footer class="footer">
+    <small class="footer_copyright">
+        &copy; {{ now.Format "2006" }} {{ .Site.Params.author.name | default .Site.Title }}
+    </small>
+
+    <div class="footer_social-icons">
+        {{- partial "socialIcons.html" site.Params.socialIcons -}}
+    </div>
+</footer>
+
+{{- if .Site.Params.goToTop -}}
+<a href="#" title="{{ T "footer.go_to_top" }}" aria-label="{{ T "footer.go_to_top" }}" id="totop">
+    {{ partial "svgs/arrowUp.svg" (dict "height" 32 "width" 32) . }}
+</a>
+{{- end -}}

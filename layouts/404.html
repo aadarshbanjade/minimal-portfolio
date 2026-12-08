@@ -1,0 +1,13 @@
+{{ define "title" }}
+404 | {{ .Site.Title }}
+{{ end }}
+
+{{ define "main" }}
+<div class="wrapper">
+    <main class="not-found" aria-label="404 Not Found">
+        <div class="title">404</div>
+        <p class="phrase">Route not found on this host.</p>
+        <a class="solution" href="{{ .Site.Home.Permalink }}">cd ~/ &rarr;</a>
+    </main>
+</div>
+{{ end }}
