@@ -784,6 +784,26 @@ a {
       border-top: 1px solid var(--border-hairline);
       margin: 2rem 0;
     }
+
+    .quiet-ref {
+      margin-top: 2.5rem;
+      padding-top: 0;
+      padding-bottom: 0;
+      font-family: $mono-family;
+      font-size: 0.78rem;
+
+      a {
+        color: var(--fg-muted);
+        text-decoration: none;
+
+        &:hover,
+        &:focus {
+          color: var(--fg-body);
+          text-decoration: underline;
+          text-decoration-color: var(--border-strong);
+        }
+      }
+    }
   }
 
   .post-nav {

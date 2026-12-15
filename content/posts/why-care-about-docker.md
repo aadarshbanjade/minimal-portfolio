@@ -1,6 +1,6 @@
 +++
 date = '2026-12-05T21:05:00+05:45'
-draft = true
+draft = false
 title = 'Why care about docker?'
 +++
 Before I try to understand any technology, I always start with why should I care? What happens if I don't care about it? What do I lose? I am stubborn to learn anything if I don't get a proper reason why I am learning it. "Because companies ask for it" is a boring answer. It's the same answer I used to get in school: "Because it's asked in an examination". If the response is such, then the whole point of learning is not coming from curiosity, it's coming from what is already established, and in demand. I think learning what is in demand is good, but for me, it does not satisfy my curiosity. "Because most companies use it?" That's fine reasoning, so now the next question is: why do all companies use it? What happens if today we remove all containers from this world? If I am doing a tech startup, and my engineers or I don't know about containers, what would I miss? Software can still run, no? So why do I care?
