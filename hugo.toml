@@ -47,6 +47,7 @@ ignoreErrors = ['additional-script-loading-error']
 [params.author]
   name = 'Aadarsh'
   intro = 'Aadarsh'
+  avatar = 'images/avatar.jpg'
   focus = 'DevOps & Cloud · Linux · Containers'
   eyebrow = '$ whoami'
   description = 'Third-year CS student in Nepal. Building a strong DevOps base, working towards ML infrastructure. I write down how things work under the hood.'
