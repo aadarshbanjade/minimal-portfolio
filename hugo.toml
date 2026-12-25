@@ -57,8 +57,9 @@ ignoreErrors = ['additional-script-loading-error']
   resume = '/resume.pdf'
 
 [[params.projects]]
-  name = 'Homelab (in progress)'
-  summary = 'linkding on Docker, in a Debian 13 VM on Proxmox.'
+  name = 'Homelab'
+  url = '/posts/homelab/'
+  summary = 'Self-hosted Linkding and Immich on Docker in a Debian VM on Proxmox, exposed via Tailscale HTTPS with LUKS-encrypted Restic backups.'
 
 [params.webmanifest]
   name = 'Aadarsh'
