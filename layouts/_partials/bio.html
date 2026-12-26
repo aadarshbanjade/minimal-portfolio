@@ -15,8 +15,8 @@
         {{ if eq .MediaType.SubType "svg" }}
         <img class="author-avatar" src="{{ .RelPermalink }}" alt="{{ $avatar_img_alt }}" width="240" height="240" />
         {{ else }}
-        {{ $image1x := $image.Fill "180x180 center webp q100" }}
-        {{ $image2x := $image.Fill "360x360 center webp q100" }}
+        {{ $image1x := $image.Fill "180x180 center png" }}
+        {{ $image2x := $image.Fill "360x360 center png" }}
         <img
             class="author-avatar"
             src="{{ $image1x.RelPermalink }}"
