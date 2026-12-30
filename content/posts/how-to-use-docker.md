@@ -90,16 +90,28 @@ Why? Because when we run that command, we create a new container from the image.
 
 But if we are going to spin up a new container from the image, it's good to remove the old one if we no longer need it. Otherwise, the list will keep growing with stopped containers.
 
-To do so, we use:
+To do so, we can use either the container name or the container ID:
 
 ```bash
-docker rm <container-name>/<container-id>
+docker rm <container-name>
 ```
 
-What about stopping already running containers? Yes, you guessed it right:
+or
 
 ```bash
-docker stop <container-name>/<container-id>
+docker rm <container-id>
+```
+
+What about stopping already running containers? Yes, you guessed it right—here too, you can use either the container name or the container ID:
+
+```bash
+docker stop <container-name>
+```
+
+or
+
+```bash
+docker stop <container-id>
 ```
 
 Stopping and removing are two different things. `docker stop` stops a running container, while `docker rm` removes a stopped container.
