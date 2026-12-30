@@ -1,22 +1,22 @@
 +++
 title = "About"
 url = "/about/"
-description = "Infrastructure engineer profile, focus areas, and contact."
+description = "ML Systems & AI Infrastructure: profile, current work, notes, and research interests."
 toc = false
 +++
 
-Infrastructure engineer focused on Linux systems, container runtimes, cloud provisioning, and automation.
+Third-year CS/IT student in Nepal, focused on systems engineering and learning ML infrastructure from the ground up.
 
-## Focus Areas
+## What I'm Doing Right Now
 
-- **Compute & Containers** — Linux internals, Docker, process isolation, reproducible images.
-- **Infrastructure as Code** — Declarative provisioning and repeatable environments.
-- **Networking & Reliability** — Edge routing, TLS, DNS, observability, and incident debugging.
+Studying ML systems fundamentals, building components from scratch to understand how things work under the hood, and running systems and inference experiments using my Proxmox homelab, free compute tiers, and rented cloud GPUs.
 
-## This Site
+## How I Document My Work
 
-This site is a black-and-white notebook for documenting how infrastructure tools work from first principles—starting with *why* a problem exists before jumping into configuration.
+I publish engineering notes and experiment logs on this site, share videos on [YouTube (@aadarshbanjade)](https://www.youtube.com/@aadarshbanjade), and push code to [GitHub](https://github.com/aadarshbanjade).
 
-You can edit this page at `content/about.md` and site details in `hugo.toml`.
+## Open To
+
+Open-source ML systems contributions, research collaborations, and graduate research opportunities in ML Systems & AI Infrastructure.
 
 <p class="quiet-ref"><a href="/mission/">mission</a></p>

@@ -1,6 +1,6 @@
 baseURL = 'https://example.org/'
 locale = 'en-us'
-title = 'Aadarsh — DevOps & Cloud · Linux · Containers'
+title = 'Aadarsh | Exploring ML Systems & AI Infrastructure'
 theme = 'hugo-blog-awesome'
 enableEmoji = false
 ignoreErrors = ['additional-script-loading-error']
@@ -36,7 +36,7 @@ ignoreErrors = ['additional-script-loading-error']
   sitename = 'aadarsh'
   handle = '~/aadarsh'
   defaultColor = 'dark'
-  description = 'Third-year CS student in Nepal. Building a strong DevOps base, working towards ML infrastructure.'
+  description = 'Third-year CS student in Nepal. Building a strong systems base and learning ML infrastructure: how models run, bottleneck, and scale on hardware.'
   mainSections = ['posts']
   toc = true
   tocOpen = false
@@ -48,9 +48,9 @@ ignoreErrors = ['additional-script-loading-error']
   name = 'Aadarsh'
   intro = 'Aadarsh'
   avatar = 'images/avatar.jpg'
-  focus = 'DevOps & Cloud · Linux · Containers'
+  focus = 'Exploring ML Systems & AI Infrastructure'
   eyebrow = '$ whoami'
-  description = 'Third-year CS student in Nepal. Building a strong DevOps base, working towards ML infrastructure. I write down how things work under the hood.'
+  description = 'Third-year CS student in Nepal. Building a strong systems base and learning ML infrastructure: how models run, bottleneck, and scale on hardware. I document what I learn through hands-on experiments, notes, videos, and code.'
 
 [params.links]
   github = 'https://github.com/aadarshbanjade'
@@ -60,7 +60,17 @@ ignoreErrors = ['additional-script-loading-error']
 [[params.projects]]
   name = 'Homelab'
   url = '/posts/homelab/'
-  summary = 'Self-hosted Linkding and Immich on Docker in a Debian VM on Proxmox, exposed via Tailscale HTTPS with LUKS-encrypted Restic backups.'
+  summary = 'Proxmox + Debian 13 systems testbed for containerized workloads, backups, and local inference experiments.'
+
+[[params.projects]]
+  name = 'Notes & Logs'
+  url = '/posts/'
+  summary = 'Engineering notes and experiment logs on systems and ML infrastructure.'
+
+[[params.projects]]
+  name = 'YouTube'
+  url = 'https://www.youtube.com/@aadarshbanjade'
+  summary = 'Videos on systems and ML infrastructure concepts (@aadarshbanjade).'
 
 [params.webmanifest]
   name = 'Aadarsh'
