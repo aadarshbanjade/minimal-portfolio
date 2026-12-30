@@ -22,6 +22,8 @@ Let's pull the `hello-world` image.
 docker pull hello-world
 ```
 
+![Pulling the hello-world image](/images/use-docker/docker-pull-hello-world.png)
+
 We got the image. How do we know what images we have pulled? We run:
 
 ```bash
@@ -34,6 +36,8 @@ or
 docker image list
 ```
 
+![Listing pulled Docker images](/images/use-docker/docker-images.png)
+
 Every image we have built or pulled from anywhere will show up here. We got the image, so now let's run a container from it.
 
 ### Running containers
@@ -43,6 +47,8 @@ To run a container from any image, we use the `docker run` command. This tells D
 ```bash
 docker run hello-world
 ```
+
+![Running the hello-world container](/images/use-docker/docker-run-hello-world.png)
 
 If everything is set up correctly, we should get the output from `hello-world`.
 
@@ -57,6 +63,8 @@ How do we know what containers are running or have already run? Docker gives us 
 ```bash
 docker ps -a
 ```
+
+`docker ps` shows only currently running containers, while `docker ps -a` shows all containers regardless of their state (running, stopped, exited, or created).
 
 This command doesn't care whether the containers are running or stopped. It displays all of them.
 
@@ -446,7 +454,7 @@ There is `python` prefixed at the beginning. What is that? Where did it come fro
 
 What Docker Compose does when we don't explicitly give a project name is use the project name as a prefix for the resources it creates.
 
-Here, the first part, `python_`, is our project name, and Docker Compose appends our network key, `our-network`, to it.
+Here, the first part, `python`, is our project name, and Docker Compose appends our network key, `our-network`, to it.
 
 Now, there can be two doubts.
 
