@@ -64,6 +64,8 @@ How do we know what containers are running or have already run? Docker gives us 
 docker ps -a
 ```
 
+![Listing all containers with docker ps -a](/images/use-docker/docker-ps-a.jpg)
+
 `docker ps` shows only currently running containers, while `docker ps -a` shows all containers regardless of their state (running, stopped, exited, or created).
 
 This command doesn't care whether the containers are running or stopped. It displays all of them.
