@@ -1,0 +1,36 @@
+# Allow standard search engines
+User-agent: *
+Allow: /
+
+# Block AI scrapers/crawlers from indexing articles, images, and feeds.
+# Only the home page (who I am) and /about/ (what I do) are permitted.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-Web
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: CCBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Bytespider
+User-agent: Applebot-Extended
+User-agent: Meta-ExternalAgent
+User-agent: Meta-ExternalFetcher
+User-agent: FacebookBot
+User-agent: Amazonbot
+User-agent: cohere-ai
+User-agent: Diffbot
+User-agent: ImagesiftBot
+User-agent: omgili
+User-agent: omgilibot
+User-agent: YouBot
+User-agent: PetalBot
+Allow: /$
+Allow: /about/
+Disallow: /posts/
+Disallow: /tags/
+Disallow: /categories/
+Disallow: /images/
+Disallow: /index.xml
