@@ -4,6 +4,8 @@ draft = false
 title = 'Automating Backups'
 +++
 
+*Previously in the homelab series: [Getting my homelab online](/posts/homelab/), [Moving beyond Linkding: Self-hosting Immich](/posts/moving-beyond-linkding-self-hosting-immich/), and [Can I actually recover my data?](/posts/can-i-actually-recover-my-data/).*
+
 First, I need to decide which tool I should use for backups. There are two tools that I came across: cron jobs and systemd timers.
 
 When I looked at the trade-offs, cron seemed simpler, quicker to edit, and more portable. It can run on other operating systems even without systemd. On the other hand, if I choose systemd, I give up some simplicity and portability but gain more control, like managing dependencies on NFS mounts and other services.

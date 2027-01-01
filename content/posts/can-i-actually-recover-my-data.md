@@ -323,3 +323,7 @@ For now, I have an encrypted external HDD, a Restic repository, and a successful
 I can be a little more confident about storing my family's photos and memories in Immich now.
 
 But there's still work to do.
+
+---
+
+*Next in the homelab series: [Automating Backups](/posts/automating-backups/).*
