@@ -97,5 +97,10 @@ ignoreErrors = ['additional-script-loading-error']
   url = '/resume.pdf'
 
 [[params.socialIcons]]
+  name = 'linkedin'
+  title = 'LinkedIn'
+  url = 'https://www.linkedin.com/in/aadarsh-banjade/'
+
+[[params.socialIcons]]
   name = 'Rss'
   url = '/index.xml'
